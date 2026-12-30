@@ -116,6 +116,7 @@ def get_status(s):
 def get_color(status):
     if status == "PASSED":
         return "seagreen"
+    elif status == "FAILED":
         return "firebrick"
     elif status == "CONDITIONAL":
         return "goldenrod"
